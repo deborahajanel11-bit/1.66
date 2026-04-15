@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #8e2de2, #ff6a88);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.sub {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #ff4e7a;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffe4ec;
+}
+
+.fade {
+    opacity: 0;
+    transition: 1s;
+}
+
+.show {
+    opacity: 1;
+}
+
+#contador {
+    font-size: 1.4em;
+    margin-top: 15px;
+}

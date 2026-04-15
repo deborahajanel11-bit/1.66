@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1 Año y 6 Meses</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #8e2de2, #ff6a88);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.sub {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #ff4e7a;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffe4ec;
+}
+
+.fade {
+    opacity: 0;
+    transition: 1s;
+}
+
+.show {
+    opacity: 1;
+}
+
+#contador {
+    font-size: 1.4em;
+    margin-top: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>1 Año y 6 Meses</h1>
+<div class="sub">Nuestro tiempo juntas</div>
+
+<div class="card">
+    <p>
+       
+Estoy muy agradecida mi amor por este tiempo que llevamos juntas, te amo con todo mi ser. Eres la mujer que siempre soñe, mi niña hermosa, cada día estoy aún más enamorada de ti. Mi niña hermosa, creeme que eres lo mejor que me ha pasado en mi vida, gracias por todo tu apoyo hacia a mi, por la paciencia, gracias por entenderme, amarme, apreciarme y darme el valor que me merezco.
+ </p>
+  <p>
+Mi princesa bella te amo con todo mi corazón, haría lo que sea para estar a tu lado toda mi vida, cada vez que te veo mi corazón se hacelera cómo nunca, me vuelves loca mujer con esa sonrisa preciosa, esos ojos que cuando los veo no puedo para de verlos por lo hermosos que son.
+ </p>
+    <div id="contador"></div>
+
+    <button onclick="mostrar()">Ver mensaje</button>
+    <p id="mensaje" class="fade"></p>
+</div>
+
+</div>
+
+<script>
+// CAMBIA ESTA FECHA POR LA SUYA
+const inicio = new Date("2024-10-14");
+
+function actualizarContador(){
+    const ahora = new Date();
+    const diferencia = ahora - inicio;
+
+    const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+    const horas = Math.floor((diferencia / (1000 * 60 * 60)) % 24);
+    const minutos = Math.floor((diferencia / (1000 * 60)) % 60);
+
+    document.getElementById("contador").innerText =
+    dias + " días " + horas + " horas " + minutos + " minutos juntos";
+}
+
+setInterval(actualizarContador, 1000);
+
+function mostrar(){
+    const mensaje = document.getElementById("mensaje");
+    mensaje.innerText = "Gracias por existir y por compartir tu vida conmigo.";
+    mensaje.classList.add("show");
+}
+</script>
+
+</body>
+</html>
